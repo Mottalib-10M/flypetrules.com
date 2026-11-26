@@ -19,7 +19,7 @@ export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners reads 
  *  declare ici sans page qui le couvre est une declaration fausse. */
 export const KNOWS_ABOUT: Record<string, string[]> = {"en": ["Airline pet fees and in-cabin carrier rules in the United States", "CDC requirements for dogs entering the United States", "USDA APHIS health certificate endorsement for pets", "Pet entry rules of Mexico, Canada, the European Union, the United Kingdom and Japan", "Planning the timeline of an international trip with a dog or cat"]};
 export const CONTACT_EMAIL = "contact@flypetrules.com";
-export const THEME_COLOR = '#1F4E79';
+export const THEME_COLOR = '#0A3161';
 export const LOGO_SYMBOL = 'PET';
 export const BING_VERIFY_CODE = '';
 export const GOOGLE_VERIFY_CODE = '';
