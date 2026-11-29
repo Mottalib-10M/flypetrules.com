@@ -13,8 +13,8 @@ const description = 'How the pet travel figures are built in 2026: CDC dog impor
 const dl = K.feeOr('delta', 'us');
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'How the figures are built', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'How the figures are built', path }])]} breadcrumbs={[{ label: 'How the figures are built' }]}>
+  <header slot="bandeau" class="pb-6"><h1 class="font-serif text-[1.75rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">How the pet travel figures are built</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>How the pet travel figures are built</h1>
     <p><strong>Every fee and rule on this site was read on the document of the body that sets it: the airline for its fee and carrier, the CDC for a dog entering the United States, USDA APHIS for what a foreign country asks. Nothing is estimated; a figure we could not read is not shown.</strong></p>
     <p>{VALUE}</p>
     <h2>1. Airline fees and carriers</h2>
