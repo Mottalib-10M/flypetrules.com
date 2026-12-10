@@ -10,7 +10,7 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-13';
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of pet travel rules for travelers leaving or returning to the United States, read on CDC, USDA APHIS and airline documents"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners reads the rules that decide whether a dog or cat can board and enter: the CDC dog import requirements and its list of high-risk countries, the USDA APHIS pages for each destination and its endorsement fees, and the pet rules and fees of US airlines, from their own pages and contracts of carriage. Each figure carries its source and the date we read it. We are not a veterinarian, an airline or a pet shipper, sell nothing and ask for no contact details."};

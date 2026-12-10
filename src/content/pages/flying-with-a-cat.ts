@@ -14,7 +14,7 @@ export default definePage({
   faqs: [
     { q: 'Can two cats travel in one carrier?', a: `On Southwest and Alaska, yes: both accept up to two animals of the same species in one carrier, for one fee, if they fit and can move. On Delta, only two young pets of the same breed and size, 8 weeks to 6 months old. Frontier writes one adult dog or cat per container.`, open: true },
     { q: 'Does a cat need the CDC form to enter the US?', a: 'No. The CDC Dog Import Form and its receipt are required for dogs only. The CDC FAQ covers dogs only. On the way out, it is the destination country that sets the rules for cats, and the APHIS page of each country lists them.' },
-    { q: 'Does Great Britain ask the tapeworm dose for cats?', a: `No. On the APHIS page for Great Britain, updated October 6, 2026, the tapeworm dose ${K.D.uk.tapeMinH} to ${K.D.uk.tapeMaxH} hours before arrival applies to dogs only. Cats still need the microchip, the rabies vaccine after a wait of ${K.D.uk.waitDays} days and the endorsed health certificate.` },
+    { q: 'Does Great Britain ask the tapeworm dose for cats?', a: `No. On the APHIS page for Great Britain, updated November 24, 2026, the tapeworm dose ${K.D.uk.tapeMinH} to ${K.D.uk.tapeMaxH} hours before arrival applies to dogs only. Cats still need the microchip, the rabies vaccine after a wait of ${K.D.uk.waitDays} days and the endorsed health certificate.` },
   ],
   body: (h) => `
 <h2>Flying with a cat on US airlines</h2>
